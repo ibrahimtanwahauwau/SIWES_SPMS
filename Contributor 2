@@ -12,7 +12,7 @@ Only the students of UMYU, Katsina, under the SIWIES Programme, that contributed
 | S/N | Full Name | Email Address | Phone Number | Matriculation Number | Role |
 |:---:|---|---|---|---|---|
 | 1 | Saifullahi Salisu Muhammad | salisumuhdsaifullahi@gmail.com | 080XXXXXXXX | U1/23/CSC/XXXX | Project Lead & Instructor|
-| 2 | Hauwa'u Ibrahim Tanwa | add your email here | 080XXXXXXXX | U1/23/CSC/XXXX | Contributor – 1st |
+| 2 | Hauwa'u Ibrahim Tanwa | ibrahimtanwahauwau@gmail.com | 080XXXXXXXX | U1/23/CSC/XXXX | Contributor – 1st |
 | 3 | Mohammed Yusuf Abubakar| muhammadyusufabubakar2005@gmail.com | 081XXXXXXXX | U1/23/CSC/XXXX | Contributor - 2nd |
 | 4 | | | | | |
 | 5 | | | | | |
