@@ -4,36 +4,41 @@
 
 The sitemap shows the proposed page hierarchy and how the pages are grouped. It does not describe the detailed steps users take within a process.
 
-## 2. Proposed sitemap
+## 2. Proposed system sitemap
 
 ```mermaid
 flowchart TD
     A["SPMS"]
-    A --> P["Public area"]
-    A --> S["Student area (authenticated)"]
-    A --> AD["Admin area (authenticated)"]
 
-    P --> P1["Home / Welcome"]
-    P --> P2["Student Registration"]
+    A --> P["Public"]
+    A --> S["Student"]
+    A --> AD["Admin"]
+
+    P --> P1["Home"]
+    P --> P2["Registration"]
     P --> P3["Login"]
 
-    S --> S1["Student Dashboard"]
-    S1 --> S2["View My Profile"]
-    S1 --> S3["Update My Profile"]
+    S --> S1["Dashboard"]
+    S1 --> S2["View Profile"]
+    S1 --> S3["Update Profile"]
+    S1 --> S4["Logout"]
 
-    AD --> AD1["Admin Dashboard"]
-    AD1 --> AD2["Student Records"]
-    AD2 --> AD3["View Student Details"]
-    AD2 --> AD4["Add Student"]
-    AD3 --> AD5["Edit Student Record"]
-    AD3 --> AD6["Delete Student Record"]
+    AD --> AD1["Dashboard"]
+    AD1 --> AD2["Manage Students"]
+    AD1 --> AD3["Add Student"]
+
+    AD2 --> AD4["View"]
+    AD2 --> AD5["Edit"]
+    AD2 --> AD6["Delete"]
+
+    AD1 --> AD8["Logout"]
 ```
 
 ## 3. Page inventory
 
 | Page | Access | Purpose |
 |---|---|---|
-| Home / Welcome | Public | Introduces SPMS and provides entry points. |
+| Home | Public | Introduces SPMS and provides entry points. |
 | Student Registration | Public | Allows a student to submit registration details. |
 | Login | Public | Authenticates students and administrators. |
 | Student Dashboard | Student | Main landing page after student login. |

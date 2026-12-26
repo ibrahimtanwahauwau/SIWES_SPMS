@@ -1,0 +1,20 @@
+DAY 4 PRACTICAL NOTES
+
+Experiments
+1. Inspect the Week 4 database in phpMyAdmin and record actual tables/columns.
+2. Identify a primary key and foreign key in the real schema.
+3. Compare one real table with the illustrative ERD.
+4. Identify a field that may be unnecessary or too sensitive.
+
+Team discussion
+- Which profile fields are genuinely required?
+- Is Programme a separate entity?
+- Can admin accounts exist without student records?
+- Who may correct official identifiers?
+- What happens to an account when a student leaves?
+
+Extra challenge: Explain how repeating department names in every student row can cause an update anomaly.
+
+Evidence: schema inventory, reviewed ERD, completed design review, proposed migration list.
+
+Safety: Do not drop, truncate or overwrite the Week 4 database.

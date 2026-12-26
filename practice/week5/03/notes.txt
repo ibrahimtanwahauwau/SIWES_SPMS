@@ -1,0 +1,17 @@
+DAY 3 PRACTICAL NOTES
+
+Experiments
+1. Preview both Mermaid diagrams.
+2. Add an alternate path to UC-03.
+3. Add an exception path to UC-04 for an expired administrator session.
+4. Check that the model never lets a student retrieve another student's record.
+
+Team discussion
+- Which fields may students edit?
+- Who approves corrections to official identifiers?
+- What happens when admin permission is revoked?
+- Which actions need an audit trail?
+
+Extra challenge: Map each Must-have FR to a use case and future test ID.
+
+Evidence: reviewed diagrams, specifications and unresolved access-control questions. Diagrams describe behaviour; they do not enforce security.

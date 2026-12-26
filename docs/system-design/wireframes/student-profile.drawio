@@ -1,2 +1,40 @@
-<?xml version='1.0' encoding='utf-8'?>
-<mxfile host="app.diagrams.net" modified="2026-12-23T00:00:00.000Z" agent="ChatGPT" version="24.7.17" type="device"><diagram id="student-profile" name="Student Profile"><mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="700" math="0" shadow="0"><root><mxCell id="0" /><mxCell id="1" parent="0" /><mxCell id="2" value="SPMS Student Portal" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=22;" vertex="1" parent="1"><mxGeometry x="30" y="25" width="940" height="55" as="geometry" /></mxCell><mxCell id="3" value="Dashboard | My Profile | Update Profile | Logout" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=15;" vertex="1" parent="1"><mxGeometry x="30" y="95" width="940" height="45" as="geometry" /></mxCell><mxCell id="4" value="My Student Profile" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=22;" vertex="1" parent="1"><mxGeometry x="250" y="160" width="700" height="50" as="geometry" /></mxCell><mxCell id="5" value="Profile photo placeholder" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=14;" vertex="1" parent="1"><mxGeometry x="70" y="230" width="150" height="150" as="geometry" /></mxCell><mxCell id="6" value="Full name: Sample Student" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=15;" vertex="1" parent="1"><mxGeometry x="260" y="235" width="650" height="40" as="geometry" /></mxCell><mxCell id="7" value="Matriculation number: UMYU/CS/0000" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=15;" vertex="1" parent="1"><mxGeometry x="260" y="290" width="650" height="40" as="geometry" /></mxCell><mxCell id="8" value="Email address: student@example.com" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=15;" vertex="1" parent="1"><mxGeometry x="260" y="345" width="650" height="40" as="geometry" /></mxCell><mxCell id="9" value="Department / Programme" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=15;" vertex="1" parent="1"><mxGeometry x="260" y="400" width="650" height="40" as="geometry" /></mxCell><mxCell id="10" value="Phone number / other approved fields" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=15;" vertex="1" parent="1"><mxGeometry x="260" y="455" width="650" height="40" as="geometry" /></mxCell><mxCell id="11" value="Update Profile" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=15;" vertex="1" parent="1"><mxGeometry x="430" y="540" width="180" height="45" as="geometry" /></mxCell></root></mxGraphModel></diagram></mxfile>
+<mxfile host="Electron" agent="ChatGPT">
+  <diagram id="student-profile" name="Student Profile">
+    <mxGraphModel dx="978" dy="757" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#6a00ff;strokeColor=#3700CC;fontStyle=1;fontSize=22;fontColor=#ffffff;" value="SPMS Student Portal" vertex="1">
+          <mxGeometry height="55" width="940" x="30" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d80073;strokeColor=#A50040;fontSize=15;fontColor=#ffffff;" value="Dashboard | My Profile | Update Profile | Logout" vertex="1">
+          <mxGeometry height="45" width="940" x="30" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0050ef;strokeColor=#001DBC;fontStyle=1;fontSize=22;fontColor=#ffffff;" value="My Student Profile" vertex="1">
+          <mxGeometry height="50" width="700" x="250" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;strokeColor=#006EAF;fontSize=14;fontColor=#ffffff;" value="Profile photo placeholder" vertex="1">
+          <mxGeometry height="150" width="150" x="70" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;strokeColor=#006EAF;fontSize=15;fontColor=#ffffff;" value="Full name: Sample Student" vertex="1">
+          <mxGeometry height="40" width="650" x="260" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;strokeColor=#006EAF;fontSize=15;fontColor=#ffffff;" value="Matriculation number: UMYU/CS/0000" vertex="1">
+          <mxGeometry height="40" width="650" x="260" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;strokeColor=#006EAF;fontSize=15;fontColor=#ffffff;" value="Email address: student@example.com" vertex="1">
+          <mxGeometry height="40" width="650" x="260" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;strokeColor=#006EAF;fontSize=15;fontColor=#ffffff;" value="Department / Programme" vertex="1">
+          <mxGeometry height="40" width="650" x="260" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;strokeColor=#006EAF;fontSize=15;fontColor=#ffffff;" value="Phone number / other approved fields" vertex="1">
+          <mxGeometry height="40" width="650" x="260" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#008a00;strokeColor=#005700;fontStyle=1;fontSize=15;fontColor=#ffffff;" value="Update Profile" vertex="1">
+          <mxGeometry height="45" width="180" x="430" y="540" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

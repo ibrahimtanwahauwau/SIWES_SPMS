@@ -1,0 +1,24 @@
+erDiagram
+    DEPARTMENTS ||--o{ PROGRAMMES : offers
+    PROGRAMMES ||--o{ STUDENTS : registers
+
+    DEPARTMENTS {
+        int department_id PK
+        string department_code UK
+        string department_name
+    }
+
+    PROGRAMMES {
+        int programme_id PK
+        int department_id FK
+        string programme_name
+        string award
+    }
+
+    STUDENTS {
+        int student_id PK
+        int programme_id FK
+        string matric_number UK
+        string first_name
+        string last_name
+    }

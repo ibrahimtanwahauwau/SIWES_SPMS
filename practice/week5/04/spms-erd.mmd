@@ -1,0 +1,28 @@
+erDiagram
+    DEPARTMENTS ||--o{ STUDENTS : contains
+    PROGRAMMES ||--o{ STUDENTS : includes
+    STUDENTS ||--o| USER_ACCOUNTS : may_have
+    DEPARTMENTS {
+        int department_id PK
+        string department_name
+    }
+    PROGRAMMES {
+        int programme_id PK
+        string programme_name
+    }
+    STUDENTS {
+        int student_id PK
+        string matric_number UK
+        string first_name
+        string last_name
+        string email
+        int department_id FK
+        int programme_id FK
+    }
+    USER_ACCOUNTS {
+        int user_id PK
+        int student_id FK
+        string password_hash
+        string role
+        string status
+    }

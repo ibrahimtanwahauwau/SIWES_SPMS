@@ -1,0 +1,55 @@
+WEEK 4 — DAY 2 PRACTICAL NOTES
+Topic: SQL Fundamentals
+
+SETUP
+- Start MySQL in XAMPP.
+- Open phpMyAdmin and select the SQL tab.
+- Execute the files in practical/ in numerical order.
+
+EXPERIMENT 1 — Create the practice database
+- Run practical/01_create_practice_database.sql.
+- Confirm that siwes_sql_lab appears in the database list.
+- Select it and verify the current database with SELECT DATABASE().
+Expected result: siwes_sql_lab exists and is selected.
+
+EXPERIMENT 2 — Create and inspect a table
+- Run practical/02_create_students_table.sql.
+- Use SHOW TABLES; and DESCRIBE students;.
+- Explain what AUTO_INCREMENT, PRIMARY KEY, NOT NULL, and UNIQUE do.
+Expected result: A students table exists with the listed columns and constraints.
+
+EXPERIMENT 3 — Insert and retrieve
+- Run practical/03_insert_sample_students.sql.
+- Run SELECT * FROM students;.
+- Retrieve only first_name, last_name, and level.
+- Filter students at level 400.
+- Sort by last_name in descending order.
+Expected result: The inserted sample records appear and each query returns the intended subset/order.
+
+EXPERIMENT 4 — Update carefully
+- First run a SELECT with the exact WHERE condition you plan to use.
+- Update one sample student's level.
+- Run SELECT again to verify only the intended row changed.
+Expected result: One selected record changes, not every record.
+
+EXPERIMENT 5 — Delete carefully
+- First SELECT the exact sample row using its matric_number.
+- Delete that one row using the same WHERE condition.
+- Run SELECT again to verify it is gone.
+Expected result: Only the chosen row is deleted.
+
+EXPERIMENT 6 — Additional query challenges
+Write SQL statements to:
+1. Find students whose first name begins with M.
+2. Find students whose level is between 200 and 400.
+3. Return only two rows.
+4. Find records with a particular matric number.
+5. Display students alphabetically by first name.
+
+SAFETY RULE
+Never run UPDATE or DELETE without first checking the matching rows with SELECT. An UPDATE or DELETE without WHERE affects every row in the table.
+
+EVIDENCE TO KEEP
+- Screenshot of the students table structure.
+- Screenshot or copied output of SELECT queries.
+- Your six challenge queries and their results.

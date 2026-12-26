@@ -1,0 +1,44 @@
+WEEK 4 — DAY 4 PRACTICAL NOTES
+Topic: Relationships and ER Diagrams
+
+EXPERIMENT 1 — Read the relationship diagram
+- Open practical/spms-relationships.mmd in a Mermaid-compatible previewer, or read it as text.
+- List each entity.
+- Underline each primary key.
+- Circle each foreign key.
+Expected result: You can identify Department, Programme, and Student and trace the one-to-many relationships.
+
+EXPERIMENT 2 — Explain cardinality
+For each relationship, complete these sentences:
+- One Department can have ______ Programmes.
+- Each Programme belongs to ______ Department.
+- One Programme can have ______ Students.
+- Each Student belongs to ______ Programme.
+Expected result: The model expresses Department 1:M Programme and Programme 1:M Student.
+
+EXPERIMENT 3 — Place the foreign key
+- Explain why department_id is stored in programmes.
+- Explain why programme_id is stored in students.
+- Explain why a foreign key is normally placed on the many side of a 1:M relationship.
+Expected result: You can justify the table design, not merely memorize it.
+
+EXPERIMENT 4 — Many-to-many design
+- Imagine a university system where students register for courses.
+- Draw or describe Student, Course, and Enrolment.
+- Identify the two foreign keys in Enrolment.
+- Explain why Enrolment may use a composite primary key.
+Expected result: You can resolve M:N into two 1:M relationships through a junction table.
+
+EXPERIMENT 5 — Design critique
+- Suggest one optional relationship or feature that may be needed in a real SPMS.
+- State the business rule before proposing a table.
+- Explain what could go wrong if the rule is guessed.
+Expected result: You understand that requirements determine the design.
+
+EVIDENCE TO KEEP
+- Your labelled ERD or written entity/relationship list.
+- Answers explaining cardinality, optionality, and foreign-key placement.
+- Your proposed many-to-many example.
+
+NOTE
+The provided diagram is a teaching model, not a claim about the exact rules used by your institution.

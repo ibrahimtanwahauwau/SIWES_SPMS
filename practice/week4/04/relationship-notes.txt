@@ -1,0 +1,20 @@
+SPMS RELATIONSHIP SUMMARY
+
+DEPARTMENTS (1) ---- (many) PROGRAMMES
+- One department may offer multiple programmes.
+- Each programme references one department.
+- Foreign key: programmes.department_id -> departments.department_id
+
+PROGRAMMES (1) ---- (many) STUDENTS
+- One programme may have multiple students.
+- Each student references one programme in this simplified model.
+- Foreign key: students.programme_id -> programmes.programme_id
+
+Notation in the Mermaid diagram:
+- || means exactly one.
+- o{ means zero or many.
+- PK means primary key.
+- FK means foreign key.
+- UK means unique key/unique constraint.
+
+This is a proposed teaching model. Confirm real business rules and optionality with the people who own the process before using it in a real institution.

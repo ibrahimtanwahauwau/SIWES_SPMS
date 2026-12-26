@@ -1,0 +1,16 @@
+flowchart TD
+    Browser[Browser: HTML, CSS, forms] -->|HTTP| Apache[Apache in XAMPP]
+    Apache --> PHP[PHP application]
+    subgraph Server[Server-side responsibilities]
+        Request[Request handling] --> Auth[Authentication and sessions]
+        Auth --> Access[Authorization and ownership]
+        Access --> Validate[Server-side validation]
+        Validate --> Rules[Business rules]
+        Rules --> Data[Data access layer]
+    end
+    PHP --> Request
+    Data -->|Prepared SQL| DB[(MySQL)]
+    DB --> Data
+    Data --> Rules
+    Rules --> PHP
+    PHP -->|HTML response| Browser

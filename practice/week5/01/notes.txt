@@ -1,0 +1,17 @@
+DAY 1 PRACTICAL NOTES
+
+Experiments
+1. Write the SPMS problem in one sentence without naming PHP, MySQL or a website.
+2. Ask a colleague to challenge the statement: who is affected, what evidence exists, what remains an assumption?
+3. Create one measurable success criterion per objective.
+4. Add an exclusion that prevents SPMS expanding into a full university management system.
+
+Team discussion
+- Who owns profile accuracy?
+- Which tasks are difficult, and what evidence supports this?
+- Which user groups may have conflicting needs?
+- What is the smallest useful first release?
+
+Extra challenge: Explain why the three highest risks have their likelihood and impact ratings.
+
+Evidence to keep: reviewed brief, stakeholder notes without unnecessary personal data, agreed scope, updated risk register.

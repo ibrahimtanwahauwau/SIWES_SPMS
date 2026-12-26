@@ -1,0 +1,19 @@
+DAY 5 PRACTICAL NOTES
+
+Experiments
+1. Preview architecture.mmd and explain each component and arrow.
+2. Sketch the five wireframes and ask a colleague to complete a task using only the sketch.
+3. Trace one Must-have requirement through use case, data dictionary, wireframe, module and test.
+4. Identify implementation steps blocked by unresolved decisions.
+
+Team discussion
+- Which component authenticates users?
+- Where is authorization enforced?
+- What evidence proves a student cannot view another student's profile?
+- What must be approved before Week 6?
+
+Extra challenge: Create a consistency audit across at least five pairs of Week 5 artefacts.
+
+Evidence: reviewed architecture, wireframes, module map, blueprint and Week 6 entry checklist.
+
+Week 5 boundary: Do not start coding the SPMS application. Week 5 produces the plan; Week 6 begins implementation.

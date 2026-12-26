@@ -1,0 +1,17 @@
+DAY 2 PRACTICAL NOTES
+
+Experiments
+1. Rewrite “the system should be fast and easy” as two testable requirements.
+2. Split a compound requirement into atomic statements.
+3. Add a negative test for each Must-have authentication/authorization requirement.
+4. Filter Must requirements and check each has verification evidence.
+
+Team discussion
+- Which profile fields are mandatory and why?
+- Which updates require approval?
+- What should a generic login error avoid revealing?
+- Which quality requirements matter most?
+
+Extra challenge: Trace one requirement from stakeholder need through use case, module and test.
+
+Evidence: interview notes, FR/NFR registers, traceability matrix, unresolved questions.

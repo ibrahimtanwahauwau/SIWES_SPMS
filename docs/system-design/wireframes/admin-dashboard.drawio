@@ -1,2 +1,70 @@
-<?xml version='1.0' encoding='utf-8'?>
-<mxfile host="app.diagrams.net" modified="2026-12-23T00:00:00.000Z" agent="ChatGPT" version="24.7.17" type="device"><diagram id="admin-dashboard" name="Admin Dashboard"><mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="700" math="0" shadow="0"><root><mxCell id="0" /><mxCell id="1" parent="0" /><mxCell id="2" value="SPMS Administration" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=22;" vertex="1" parent="1"><mxGeometry x="30" y="25" width="940" height="55" as="geometry" /></mxCell><mxCell id="3" value="Navigation: Dashboard | Student Records | Add Student | Logout" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=15;" vertex="1" parent="1"><mxGeometry x="30" y="95" width="940" height="45" as="geometry" /></mxCell><mxCell id="4" value="Welcome, Administrator" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=22;" vertex="1" parent="1"><mxGeometry x="50" y="165" width="900" height="50" as="geometry" /></mxCell><mxCell id="5" value="Total student records" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#333333;fontSize=16;" vertex="1" parent="1"><mxGeometry x="70" y="245" width="250" height="100" as="geometry" /></mxCell><mxCell id="6" value="Recently added / updated (optional)" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#333333;fontSize=16;" vertex="1" parent="1"><mxGeometry x="375" y="245" width="250" height="100" as="geometry" /></mxCell><mxCell id="7" value="Admin actions" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#333333;fontSize=16;" vertex="1" parent="1"><mxGeometry x="680" y="245" width="250" height="100" as="geometry" /></mxCell><mxCell id="8" value="Student Records" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=22;" vertex="1" parent="1"><mxGeometry x="50" y="390" width="900" height="45" as="geometry" /></mxCell><mxCell id="9" value="Matric No." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=14;" vertex="1" parent="1"><mxGeometry x="70" y="455" width="180" height="35" as="geometry" /></mxCell><mxCell id="10" value="Student Name" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=14;" vertex="1" parent="1"><mxGeometry x="260" y="455" width="220" height="35" as="geometry" /></mxCell><mxCell id="11" value="Department" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=14;" vertex="1" parent="1"><mxGeometry x="490" y="455" width="180" height="35" as="geometry" /></mxCell><mxCell id="12" value="Actions" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=14;" vertex="1" parent="1"><mxGeometry x="680" y="455" width="230" height="35" as="geometry" /></mxCell><mxCell id="13" value="Sample Student 1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=15;" vertex="1" parent="1"><mxGeometry x="70" y="500" width="180" height="40" as="geometry" /></mxCell><mxCell id="14" value="Student Name" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=15;" vertex="1" parent="1"><mxGeometry x="260" y="500" width="220" height="40" as="geometry" /></mxCell><mxCell id="15" value="Department" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=15;" vertex="1" parent="1"><mxGeometry x="490" y="500" width="180" height="40" as="geometry" /></mxCell><mxCell id="16" value="View | Edit | Delete" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=15;" vertex="1" parent="1"><mxGeometry x="680" y="500" width="230" height="40" as="geometry" /></mxCell><mxCell id="17" value="Sample Student 2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=15;" vertex="1" parent="1"><mxGeometry x="70" y="550" width="180" height="40" as="geometry" /></mxCell><mxCell id="18" value="Student Name" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=15;" vertex="1" parent="1"><mxGeometry x="260" y="550" width="220" height="40" as="geometry" /></mxCell><mxCell id="19" value="Department" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=15;" vertex="1" parent="1"><mxGeometry x="490" y="550" width="180" height="40" as="geometry" /></mxCell><mxCell id="20" value="View | Edit | Delete" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=15;" vertex="1" parent="1"><mxGeometry x="680" y="550" width="230" height="40" as="geometry" /></mxCell><mxCell id="21" value="Search / filter / pagination (if required)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=14;" vertex="1" parent="1"><mxGeometry x="250" y="625" width="500" height="35" as="geometry" /></mxCell></root></mxGraphModel></diagram></mxfile>
+<mxfile host="Electron" agent="ChatGPT" pageGroups="1">
+  <diagram id="admin-dashboard" name="Admin Dashboard">
+    <mxGraphModel dx="1319" dy="1020" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#6a00ff;strokeColor=#3700CC;fontStyle=1;fontSize=22;fontColor=#ffffff;" value="SPMS Administration" vertex="1">
+          <mxGeometry height="55" width="940" x="30" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;strokeColor=#006EAF;fontSize=15;fontColor=#ffffff;" value="Navigation: Dashboard | Student Records | Add Student | Logout" vertex="1">
+          <mxGeometry height="45" width="940" x="30" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a20025;strokeColor=#6F0000;fontStyle=1;fontSize=22;fontColor=#ffffff;" value="Welcome, Administrator" vertex="1">
+          <mxGeometry height="50" width="900" x="50" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#76608a;strokeColor=#432D57;fontSize=16;fontColor=#ffffff;" value="Total student records" vertex="1">
+          <mxGeometry height="100" width="250" x="70" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#76608a;strokeColor=#432D57;fontSize=16;fontColor=#ffffff;" value="Recently added / updated (optional)" vertex="1">
+          <mxGeometry height="100" width="250" x="375" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#76608a;strokeColor=#432D57;fontSize=16;fontColor=#ffffff;" value="Admin actions" vertex="1">
+          <mxGeometry height="100" width="250" x="680" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=22;gradientColor=#97d077;" value="Student Records" vertex="1">
+          <mxGeometry height="45" width="900" x="50" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a0522d;strokeColor=#6D1F00;fontSize=14;fontColor=#ffffff;" value="Matric No." vertex="1">
+          <mxGeometry height="35" width="180" x="70" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a0522d;strokeColor=#6D1F00;fontSize=14;fontColor=#ffffff;" value="Student Name" vertex="1">
+          <mxGeometry height="35" width="220" x="260" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a0522d;strokeColor=#6D1F00;fontSize=14;fontColor=#ffffff;" value="Department" vertex="1">
+          <mxGeometry height="35" width="180" x="490" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a0522d;strokeColor=#6D1F00;fontSize=14;fontColor=#ffffff;" value="Actions" vertex="1">
+          <mxGeometry height="35" width="230" x="680" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a0522d;strokeColor=#6D1F00;fontSize=15;fontColor=#ffffff;" value="Sample Student 1" vertex="1">
+          <mxGeometry height="40" width="180" x="70" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a0522d;strokeColor=#6D1F00;fontSize=15;fontColor=#ffffff;" value="Student Name" vertex="1">
+          <mxGeometry height="40" width="220" x="260" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a0522d;strokeColor=#6D1F00;fontSize=15;fontColor=#ffffff;" value="Department" vertex="1">
+          <mxGeometry height="40" width="180" x="490" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e51400;strokeColor=#B20000;fontStyle=1;fontSize=15;fontColor=#ffffff;" value="View | Edit | Delete" vertex="1">
+          <mxGeometry height="40" width="230" x="680" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a0522d;strokeColor=#6D1F00;fontSize=15;fontColor=#ffffff;" value="Sample Student 2" vertex="1">
+          <mxGeometry height="40" width="180" x="70" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a0522d;strokeColor=#6D1F00;fontSize=15;fontColor=#ffffff;" value="Student Name" vertex="1">
+          <mxGeometry height="40" width="220" x="260" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a0522d;strokeColor=#6D1F00;fontSize=15;fontColor=#ffffff;" value="Department" vertex="1">
+          <mxGeometry height="40" width="180" x="490" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e51400;strokeColor=#B20000;fontStyle=1;fontSize=15;fontColor=#ffffff;" value="View | Edit | Delete" vertex="1">
+          <mxGeometry height="40" width="230" x="680" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#6a00ff;strokeColor=#3700CC;fontSize=14;fontColor=#ffffff;" value="Search / filter / pagination (if required)" vertex="1">
+          <mxGeometry height="35" width="500" x="250" y="625" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

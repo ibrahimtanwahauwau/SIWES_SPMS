@@ -1,0 +1,61 @@
+WEEK 4 — DAY 5 PRACTICAL NOTES
+Topic: SPMS Database Design
+
+EXECUTION ORDER
+1. Start MySQL in XAMPP.
+2. Open phpMyAdmin.
+3. Read practical/01_create_spms_schema.sql completely, then execute it.
+4. Execute practical/02_insert_sample_data.sql.
+5. Execute practical/03_verify_spms_schema.sql.
+
+EXPERIMENT 1 — Create the database and tables
+- Confirm spms_training appears in the database list.
+- Expand it and confirm departments, programmes, and students exist.
+- Run DESCRIBE on all three tables.
+Expected result: Three tables exist with the intended columns and keys.
+
+EXPERIMENT 2 — Inspect the relationships
+- Identify departments.department_id.
+- Identify programmes.department_id.
+- Identify programmes.programme_id.
+- Identify students.programme_id.
+- Explain each foreign-key link.
+Expected result: Department -> Programme -> Student is represented by foreign keys.
+
+EXPERIMENT 3 — Insert parent and child records
+- Add a new department.
+- Add a programme that references the new department.
+- Add a student that references the new programme.
+- Try the child insert before creating its parent and observe the result.
+Expected result: Parent rows must exist before dependent rows can reference them.
+
+EXPERIMENT 4 — Query across tables
+- Run the JOIN query in practical/03_verify_spms_schema.sql.
+- Identify which columns are used to match rows.
+- Modify the SELECT list to show only matric_number, first_name, programme_name, and department_name.
+Expected result: Each student is displayed with the related programme and department names.
+
+EXPERIMENT 5 — Validate a business rule
+- Try inserting a duplicate matriculation number.
+- Try inserting a programme with a department_id that does not exist.
+- Record the errors and explain which constraint caused each rejection.
+Expected result: UNIQUE and FOREIGN KEY constraints protect the schema.
+
+EXPERIMENT 6 — Design reflection
+Write a short paragraph answering:
+- What information belongs in departments?
+- What information belongs in programmes?
+- What information belongs in students?
+- Which features are deliberately not included yet, and why?
+
+IMPORTANT DESIGN/SECURITY NOTES
+- This is a training schema, not a production-ready application database.
+- Do not add plaintext passwords to the students table.
+- Do not commit real student data, credentials, or private institutional records.
+- Do not run destructive reset commands against data you need.
+
+EVIDENCE TO KEEP
+- Screenshot of the three tables.
+- Screenshot of DESCRIBE output or table structure.
+- Result of the JOIN query.
+- Your answers to the review questions and design reflection.

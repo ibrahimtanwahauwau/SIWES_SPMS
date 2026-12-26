@@ -1,0 +1,40 @@
+WEEK 4 — DAY 1 PRACTICAL NOTES
+Topic: Relational Databases and MySQL
+
+Before starting:
+1. Open XAMPP Control Panel.
+2. Start MySQL. Start Apache if you will use phpMyAdmin.
+3. Open http://localhost/phpmyadmin/
+4. If a service fails, record the complete error. Do not reinstall or change ports without investigating.
+
+EXPERIMENT 1 — Identify the tools
+- In your own words, write what XAMPP, MySQL, SQL, and phpMyAdmin each do.
+- Confirm which services are running.
+Expected result: You can distinguish the database server from the browser-based administration tool.
+
+EXPERIMENT 2 — Inspect the server
+- Open phpMyAdmin and select the SQL tab.
+- Run the three inspection queries in mysql-fundamentals.md.
+- Record the MySQL/MariaDB version shown.
+- Observe whether SELECT DATABASE() returns a database name or NULL.
+Expected result: The version query returns one row; SHOW DATABASES lists databases visible to your account.
+
+EXPERIMENT 3 — Understand table structure
+- In a notebook, design a simple table for books in a library.
+- Include at least five columns.
+- For each column, choose a data type and explain why.
+- Identify which column could be a primary key.
+Expected result: You can explain each column and why its type is appropriate.
+
+EXPERIMENT 4 — Think relationally
+- Write three examples of data that should not be repeatedly copied into every student record.
+- Explain which separate table could store each repeated fact.
+Expected result: You can identify duplication and suggest related tables.
+
+EVIDENCE TO KEEP
+- Screenshot of phpMyAdmin showing the server/database list (hide any private information).
+- MySQL version result.
+- Your book-table design and answers to the review questions.
+
+IMPORTANT
+Do not create the final SPMS database today. Day 5 is reserved for that. Never share database passwords or private server details in screenshots.

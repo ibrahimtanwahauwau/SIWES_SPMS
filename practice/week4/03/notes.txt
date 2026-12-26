@@ -1,0 +1,51 @@
+WEEK 4 — DAY 3 PRACTICAL NOTES
+Topic: Keys and Constraints
+
+SETUP
+- Start MySQL and open phpMyAdmin.
+- Open practical/01_keys_and_constraints.sql and read it before execution.
+- Run the complete script.
+
+EXPERIMENT 1 — Inspect the schema
+- Run SHOW TABLES;.
+- Run DESCRIBE departments; and DESCRIBE students;.
+- Identify the primary key in each table.
+- Identify the foreign key in students.
+Expected result: Two tables exist, and students.department_id references departments.department_id.
+
+EXPERIMENT 2 — Insert valid records
+- Insert a department with a new department_code.
+- Insert a student using that department's existing department_id.
+- Query both tables to verify the records.
+Expected result: Valid rows are accepted.
+
+EXPERIMENT 3 — Test UNIQUE
+- Try inserting a second department using an existing department_code.
+- Record the error message.
+Expected result: MySQL rejects the duplicate unique value.
+
+EXPERIMENT 4 — Test NOT NULL
+- Try inserting a student without the required first_name.
+- Record the error message.
+Expected result: MySQL rejects the row because first_name is required.
+
+EXPERIMENT 5 — Test the foreign key
+- Try inserting a student with a department_id that does not exist.
+- Record the error message.
+Expected result: MySQL rejects the orphan reference.
+
+EXPERIMENT 6 — Test the CHECK rule
+- Try inserting a student with a level outside the allowed range.
+- Check the server version if the constraint does not behave as expected.
+Expected result: On a MySQL version that enforces CHECK constraints, the invalid level is rejected.
+
+DISCUSSION TASK
+Explain why the database should enforce important rules even when the PHP form also validates input.
+
+EVIDENCE TO KEEP
+- Table structure screenshots.
+- One successful valid insert.
+- Error messages from duplicate, missing required value, and invalid foreign-key experiments.
+- Short explanations of each constraint.
+
+Do not treat a failed invalid insert as a problem with the exercise: rejection is the expected demonstration.

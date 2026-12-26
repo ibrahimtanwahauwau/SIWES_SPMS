@@ -1,0 +1,19 @@
+flowchart LR
+    Student([Student])
+    Admin([Administrator])
+    subgraph SPMS[Student Profile Management System]
+        UC1((UC-01 Sign in))
+        UC2((UC-02 View own profile))
+        UC3((UC-03 Update permitted details))
+        UC4((UC-04 Search records))
+        UC5((UC-05 Review record))
+        UC6((UC-06 Sign out))
+    end
+    Student --- UC1
+    Student --- UC2
+    Student --- UC3
+    Student --- UC6
+    Admin --- UC1
+    Admin --- UC4
+    Admin --- UC5
+    Admin --- UC6
